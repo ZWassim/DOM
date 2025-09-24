@@ -1,0 +1,253 @@
+.navbar-brand {
+  color: green !important;
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+i {
+  font-size: 25px;
+  cursor: pointer;
+  margin: 0 8px;
+  color: black;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.shopping-card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #e7e7e7;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 30px 0;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.total-price {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.total-price span {
+  font-size: 30px;
+}
+
+.total {
+  font-weight: bold;
+  color: #2e86de;
+}
+
+.list-products {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.card {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 300px;
+  margin: 10px;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.card-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card-text {
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.unit-price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #27ae60;
+  margin: 15px 0;
+}
+
+.quantity-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.quantity-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.quantity {
+  font-size: 16px;
+  font-weight: bold;
+  min-width: 40px;
+  text-align: center;
+}
+
+.actions-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.fa-plus-circle, .fa-minus-circle {
+  color: #2e86de;
+  transition: all 0.3s ease;
+}
+
+.fa-plus-circle:hover, .fa-minus-circle:hover {
+  color: #1b6bc1;
+  transform: scale(1.1);
+}
+
+.fa-trash-alt {
+  color: #de6b5c;
+  transition: all 0.3s ease;
+}
+
+.fa-trash-alt:hover {
+  color: #c23616;
+  transform: scale(1.1);
+}
+
+.fa-heart {
+  color: #ccc;
+  transition: all 0.3s ease;
+}
+
+.fa-heart:hover, .fa-heart.liked {
+  color: #ff4757;
+  transform: scale(1.1);
+}
+
+.fas, .far {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+* {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+button, .btn, i, .fas, .far {
+    background: transparent !important;
+    padding: 5px !important;
+}
+
+@media (max-width: 768px) {
+  .shopping-card-container {
+    width: 95%;
+    padding: 20px;
+  }
+  
+  .list-products {
+    gap: 20px;
+  }
+  
+  .card {
+    width: 100%;
+    max-width: 300px;
+    margin: 5px;
+  }
+  
+  i {
+    font-size: 22px;
+    margin: 0 6px;
+  }
+  
+  .quantity {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .shopping-card-container {
+    padding: 15px;
+  }
+  
+  .actions-section {
+    gap: 15px;
+  }
+  
+  .quantity-section {
+    gap: 10px;
+  }
+  
+  i {
+    font-size: 20px;
+    margin: 0 4px;
+  }
+}
+
+.hidden-product {
+    display: none !important;
+}
+
+.total-price-container {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* space between total and button */
+  margin-top: 20px;
+}
+
+.total-price span {
+  font-size: 30px;
+}
+
+.undo-btn {
+  padding: 8px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #f0ad4e; /* orange color */
+  color: rgb(5, 5, 5);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.undo-btn:hover {
+  background-color: #ec971f; /* darker on hover */
+}
